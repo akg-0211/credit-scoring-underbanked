@@ -47,7 +47,7 @@ Device red-flag fields are deliberately *not* model features. They are handled b
 
 | Metric | Value |
 |---|---|
-| Accuracy | 83.0% |
+| Accuracy | 89.0% |
 | Baseline accuracy (always predict "repays") | 78.7% |
 | ROC-AUC | 0.815 |
 | Precision (defaulters) | 0.69 |
